@@ -1,0 +1,130 @@
+﻿━━━━━━━━ 繁體中文 ━━━━━━━━
+
+週表工坊 使用條款
+（2026-12-22 起適用）
+
+安裝或使用本程式，即表示你同意以下條款。
+
+1. 關於本程式
+本程式免費提供。所有素材與圖片都在你的電腦上處理，不會上傳。
+
+2. 你做出來的圖
+・用本程式做出的週表、YT 封面等圖片，可以自由用於個人與商業用途（直播、收益化影片、社群貼文、周邊商品等），不需要標註本程式。
+・你自己放進來的素材（立繪、背景、Logo、字型等），權利屬於原權利人。請確認你有權使用；因這些素材產生的爭議，由使用者自行負責。
+
+3. 內建模板
+・內建模板的設計著作權屬於週表工坊。
+・你可以用模板做圖，也可以自由修改成自己的作品。
+・不得把模板本身（版面設計、模板程式檔）抽出來單獨販售、轉售，或當作模板包、素材包散布。
+
+4. 分享安裝檔
+・可以免費分享本程式未經修改的原版安裝檔。
+・不得修改、重新包裝或夾帶其他程式，也不得收費販售或當作付費內容的附贈品。
+・分享時建議一併附上你取得本程式的來源。
+
+5. 內附字型與第三方元件
+・本程式內附 8 款以 SIL Open Font License 1.1 授權的字型。版權聲明與授權全文請見安裝資料夾 licenses 內的「字型授權-OFL.txt」，或 APP 內「關於／授權」。
+・字型商店裡下載的字型由各自的作者授權，請參考商店中各字型的來源頁面。
+・本程式以 Electron 製作，其授權見安裝資料夾內的 LICENSE.electron.txt 與 LICENSES.chromium.html。
+
+6. 隱私
+本程式不收集、不上傳任何個人資料或使用紀錄。只有在你於字型商店按下「下載」時，才會連線到 GitHub 下載該字型檔。
+
+7. 免責聲明
+本程式依「現狀」提供，不保證沒有錯誤，也不保證適合特定用途。因使用本程式造成的任何損失（包括資料遺失），作者不負賠償責任。請定期備份你的專案檔與素材。
+
+8. 回報問題
+發現錯誤或有建議，請向你取得本程式的來源（下載頁面或分享給你的人）回報。
+
+9. 條款更新
+條款可能隨新版本更新，以你所使用版本內附的條款為準。
+
+© 2026 週表工坊
+
+
+━━━━━━━━ 日本語 ━━━━━━━━
+
+週表工坊（週間予定工房） 利用規約
+（2026-12-22 より適用）
+
+本アプリをインストールまたは使用した時点で、以下の規約に同意したものとみなします。
+
+1. 本アプリについて
+本アプリは無料で提供されます。素材や画像の処理はすべてお使いのパソコン上で行われ、アップロードされることはありません。
+
+2. 作成した画像
+・本アプリで作成した週間スケジュールや YouTube サムネイルなどの画像は、個人利用・商用利用（配信、収益化動画、SNS 投稿、グッズなど）を問わず自由に使えます。本アプリのクレジット表記は不要です。
+・ご自身で読み込んだ素材（立ち絵、背景、ロゴ、フォントなど）の権利は、それぞれの権利者に帰属します。使用する権利があることをご確認ください。これらの素材に関する紛争は利用者の責任となります。
+
+3. 内蔵テンプレート
+・内蔵テンプレートのデザインの著作権は週表工坊に帰属します。
+・テンプレートを使った画像の作成や、自分の作品としての自由な改変は可能です。
+・テンプレートそのもの（レイアウトデザイン、テンプレートのプログラムファイル）を取り出して単体で販売・転売すること、テンプレート集や素材集として配布することは禁止します。
+
+4. インストーラーの共有
+・改変していないオリジナルのインストーラーは、無料で共有できます。
+・改変、再パッケージ、他のプログラムの同梱、有料での販売、有料コンテンツの特典としての配布は禁止します。
+・共有する際は、本アプリの入手元もあわせて伝えることをおすすめします。
+
+5. 同梱フォントとサードパーティ製コンポーネント
+・本アプリには SIL Open Font License 1.1 で提供されている 8 書体が同梱されています。著作権表示とライセンス全文は、インストールフォルダ内 licenses の「字型授權-OFL.txt」、またはアプリ内の「情報／ライセンス」をご覧ください。
+・フォントストアからダウンロードするフォントは、それぞれの作者のライセンスに従います。ストアに表示される各フォントの入手元ページをご確認ください。
+・本アプリは Electron で作られています。そのライセンスはインストールフォルダ内の LICENSE.electron.txt と LICENSES.chromium.html をご覧ください。
+
+6. プライバシー
+本アプリは個人情報や利用履歴を収集・送信しません。フォントストアで「ダウンロード」を押したときのみ、そのフォントファイルを取得するために GitHub に接続します。
+
+7. 免責事項
+本アプリは「現状のまま」提供され、不具合がないことや特定の目的に適合することを保証しません。本アプリの使用によって生じたいかなる損害（データの消失を含む）についても、作者は責任を負いません。プロジェクトファイルや素材は定期的にバックアップしてください。
+
+8. 不具合の報告
+不具合やご要望は、本アプリの入手元（ダウンロードページ、または共有してくれた方）までお知らせください。
+
+9. 規約の更新
+規約は新しいバージョンで更新されることがあります。お使いのバージョンに同梱された規約が適用されます。
+
+© 2026 週表工坊
+
+
+━━━━━━━━ English ━━━━━━━━
+
+週表工坊 (Schedule Studio) Terms of Use
+(Effective 2026-12-22)
+
+By installing or using this application, you agree to the following terms.
+
+1. About this application
+This application is provided free of charge. All assets and images are processed on your own computer and are never uploaded.
+
+2. Images you create
+- Schedules, YouTube thumbnails and other images made with this application may be used freely for personal and commercial purposes (streams, monetized videos, social media posts, merchandise, etc.). No credit to this application is required.
+- Assets you add yourself (character art, backgrounds, logos, fonts, etc.) remain the property of their respective rights holders. Make sure you have the right to use them; you are responsible for any dispute arising from them.
+
+3. Built-in templates
+- The designs of the built-in templates are copyrighted by 週表工坊.
+- You may use the templates to create images and freely modify them into your own work.
+- You may not extract the templates themselves (layout designs or template program files) to sell or resell them on their own, or distribute them as template or asset packs.
+
+4. Sharing the installer
+- You may share the original, unmodified installer free of charge.
+- You may not modify it, repackage it, bundle other programs with it, sell it, or offer it as a bonus for paid content.
+- When sharing, please also mention where you obtained this application.
+
+5. Bundled fonts and third-party components
+- This application includes 8 fonts licensed under the SIL Open Font License 1.1. Their copyright notices and the full license text are in "字型授權-OFL.txt" in the licenses folder of the installation directory, and under "About / Licenses" in the application.
+- Fonts downloaded from the font store are licensed by their respective authors; see each font's source page shown in the store.
+- This application is built with Electron; see LICENSE.electron.txt and LICENSES.chromium.html in the installation directory.
+
+6. Privacy
+This application does not collect or send any personal data or usage records. It connects to GitHub only when you press "Download" in the font store, to fetch that font file.
+
+7. Disclaimer
+This application is provided "as is", without warranty of any kind, including that it is free of errors or fit for a particular purpose. The author is not liable for any loss (including data loss) arising from its use. Please back up your project files and assets regularly.
+
+8. Reporting problems
+To report a bug or make a suggestion, please contact the place where you obtained this application (the download page or the person who shared it with you).
+
+9. Changes to these terms
+These terms may be updated with new versions. The terms included with the version you use apply.
+
+© 2026 週表工坊
